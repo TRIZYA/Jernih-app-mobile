@@ -11,8 +11,13 @@
 .svn/
 .swiftpm/
 build/
-app/
 migrate_working_dir/
+
+# Release and build artifacts
+*.apk
+*.aab
+*.dm
+*.sha1
 
 # IntelliJ related
 *.iml

@@ -33,11 +33,6 @@ flutter run
 flutter build apk --release
 ```
 
-APK tersedia di `build/app/outputs/flutter-apk/app-release.apk`.
-
-Salinan APK yang siap dibagikan berada di `app/app-release.apk`.
-
-Untuk APK terpisah berdasarkan arsitektur perangkat:
 
 ```bash
 flutter build apk --release --split-per-abi
@@ -51,7 +46,7 @@ Dengan perangkat yang terhubung melalui USB debugging:
 flutter install --release
 ```
 
-Atau salin `app/app-release.apk` ke Android, buka file tersebut, lalu pilih **Install**. Aktifkan izin instalasi dari sumber tidak dikenal jika diminta.
+Atau salin `build/app/outputs/flutter-apk/app-release.apk` ke Android, buka file tersebut, lalu pilih **Install**. Aktifkan izin instalasi dari sumber tidak dikenal jika diminta.
 
 ## Test
 
