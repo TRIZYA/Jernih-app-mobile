@@ -19,7 +19,7 @@ Jernih adalah aplikasi Flutter untuk meningkatkan kejernihan dan resolusi gambar
 ## Instalasi Development
 
 ```bash
-git clone <URL_REPOSITORY>
+git clone https://github.com/TRIZYA/Jernih-app-mobile
 cd image-scaler-app
 flutter doctor
 flutter pub get
